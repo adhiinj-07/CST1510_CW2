@@ -9,9 +9,9 @@ Run it:  python auth.py
 from pathlib import Path
 
 import bcrypt
-
+import sqlite3
 USERS_FILE = Path(__file__).parent / "DATA" / "users.txt"
-
+DB_PATH = Path(__file__).parent / "DATA" / "app.db"
 
 def generate_hash(password):
     """Turn a password into a bcrypt hash (returned as text)."""
