@@ -1,4 +1,5 @@
 time,place,mag,mag_type,depth_km,significance,tsunami
+2026-12-17 18:57:20,South Sandwich Islands region,4.8,mb,103.648,354,0
 2026-12-17 17:43:15,"71 km SSE of Perryville, Alaska",2.8,ml,11.1,121,0
 2026-12-17 17:10:18,"73 km WSW of Nanwalek, Alaska",3.3,ml,73.2,168,0
 2026-12-17 16:53:14,"Bonin Islands, Japan region",4.5,mb,511.107,312,0
@@ -7,7 +8,6 @@ time,place,mag,mag_type,depth_km,significance,tsunami
 2026-12-17 15:00:33,"16 km WSW of Big Lake, Alaska",2.9,ml,51.4,129,0
 2026-12-17 14:50:41,"98 km SSE of Perryville, Alaska",3.0,ml,5.0,138,0
 2026-12-17 14:36:57,"80 km N of Ruteng, Indonesia",5.1,mb,13.121,400,0
-2026-12-17 13:33:25,"2 km SSE of Pāhala, Hawaii",2.65,md,31.0699996948242,108,0
 2026-12-17 13:16:15,"138 km SSE of Perryville, Alaska",3.6,ml,2.6,199,0
 2026-12-17 12:58:50,"140 km SSE of Perryville, Alaska",4.0,ml,8.1,246,0
 2026-12-17 12:07:06,"93 km S of Adak, Alaska",4.1,ml,10.2,259,0
@@ -106,8 +106,14 @@ time,place,mag,mag_type,depth_km,significance,tsunami
 2026-12-15 08:08:11,"48 km E of Ossora, Russia",4.8,mb,27.735,354,0
 2026-12-15 06:43:48,"97 km WSW of Abra Pampa, Argentina",4.6,mb,235.282,326,0
 2026-12-15 06:21:57,"52 km ENE of Ossora, Russia",5.3,mww,10.0,432,0
+2026-12-15 06:12:49,"191 km SSE of Unalaska, Alaska",3.2,ml,17.8,158,0
+2026-12-15 05:46:51,"141 km SW of Adak, Alaska",4.1,ml,7.2,259,0
+2026-12-15 05:16:26,"233 km W of Adak, Alaska",2.7,ml,11.9,112,0
 2026-12-15 05:15:06,"125 km WNW of Ternate, Indonesia",4.7,mb,39.524,340,0
 2026-12-15 04:55:38,"27 km N of Murghob, Tajikistan",4.3,mb,142.531,284,0
+2026-12-15 03:57:37,"186 km SW of Nikolski, Alaska",3.4,ml,4.9,178,0
+2026-12-15 03:42:26,"269 km WSW of Adak, Alaska",3.4,ml,11.3,178,0
+2026-12-15 03:33:25,"9 km NW of Minto, Alaska",2.5,ml,9.0,96,0
 2026-12-15 02:54:13,"68 km E of Ossora, Russia",4.8,mb,10.0,354,0
 2026-12-15 02:25:40,"14 km W of Sarangani, Philippines",4.7,mb,77.804,340,0
 2026-12-15 02:19:59,"161 km ESE of Taira, Japan",4.7,mww,10.0,340,0
@@ -493,9 +499,3 @@ time,place,mag,mag_type,depth_km,significance,tsunami
 2026-12-09 17:56:56,"Rat Islands, Aleutian Islands, Alaska",4.6,mb,16.998,326,0
 2026-12-09 17:54:07,"282 km ESE of Attu Station, Alaska",3.2,ml,10.0,158,0
 2026-12-09 17:42:03,"Rat Islands, Aleutian Islands, Alaska",3.1,ml,7.79,148,0
-2026-12-09 17:39:38,"280 km SE of Attu Station, Alaska",3.4,ml,10.0,178,0
-2026-12-09 17:32:00,"79 km SE of Phek, India",4.6,mb,106.585,326,0
-2026-12-09 17:22:55,"Rat Islands, Aleutian Islands, Alaska",3.1,ml,8.245,148,0
-2026-12-09 17:17:37,"44 km SSE of Nikolski, Alaska",2.8,ml,10.0,121,0
-2026-12-09 17:01:41,"61 km SE of Akutan, Alaska",2.6,ml,54.2,104,0
-2026-12-09 16:47:26,southeast of the Loyalty Islands,4.5,mb,86.874,312,0
