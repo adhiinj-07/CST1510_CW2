@@ -31,9 +31,12 @@ def create_user_table(conn):
                        password_hash TEXT NOT NULL)''')
     conn.commit()
 
-def add_user_to_db(conn, username,hash):
+def add_user_to_db(conn, username, password_hash):
     cursor = conn.cursor()
-    cursor.execute("INSERT INTO users (username, password_hash) VALUES (?, ?)", (username, password_hash))
+    cursor.execute(
+        "INSERT INTO users (username, password_hash) VALUES (?, ?)",
+        (username, password_hash)
+    )
     conn.commit()
     print(f"User {username} added to the database.")
 
