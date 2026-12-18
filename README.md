@@ -19,15 +19,22 @@ dashboard.
 
 ## Project Features
 
-- Fetching data from an external source
-- Saving data to a CSV file
+- Fetching earthquake data from an external source
+- Saving earthquake data to CSV
 - Loading CSV records into SQLite
 - Registering users
 - Secure password hashing using bcrypt
 - User login and logout
 - Protected Streamlit dashboard
-- Displaying database records
-- Automated testing
+- Displaying earthquake records
+- Creating new earthquake records
+- Reading individual earthquake records
+- Updating existing earthquake records
+- Deleting earthquake records with confirmation
+- Earthquake magnitude distribution chart
+- Average earthquake depth statistics
+- Maximum earthquake depth statistics
+- Automated unit testing
 
 ## Project Structure
 
@@ -118,27 +125,93 @@ python auth.py
 The terminal authentication program uses a local users.txt
 file. Existing users can be transferred to SQLite using
 the database-loading program.
+## CRUD Functionality
 
+The application supports four CRUD operations.
+## Earthquake Data Visualisation
+
+The Streamlit dashboard provides visualisations
+and statistics to help users explore earthquake data.
+
+### Magnitude Distribution
+
+A bar chart displays the distribution of earthquake
+magnitudes across different magnitude ranges.
+
+Pandas is used to process numerical magnitude values
+and calculate the frequency within each range.
+
+### Earthquake Depth Statistics
+
+The dashboard displays:
+
+- Average earthquake depth in kilometres
+- Maximum earthquake depth in kilometres
+
+These statistics are calculated using Pandas.
+
+The charts and statistics currently use the records
+loaded into the dashboard's data preview, which
+is limited to the first 100 records.
+### Create
+
+Authenticated users can add new earthquake records
+to the SQLite database.
+
+### Read
+
+Users can retrieve individual earthquake records
+using their unique Record ID.
+
+### Update
+
+Users can modify existing earthquake records
+using their Record ID.
+
+### Delete
+
+Users can remove earthquake records using their
+Record ID and a confirmation checkbox.
+
+These operations are implemented using Python
+functions in app_model/records.py.
 ## Running Automated Tests
 
-The project includes automated tests using Python unittest.
+The application uses Python's unittest framework
+for automated testing.
 
-Run:
+Run all tests from the project directory:
 
-```powershell
-python -m unittest discover -s tests -v
-```
+    python -m unittest discover -s tests -v
 
-The tests cover:
+The project contains eight automated tests.
 
-1. Correct password verification
-2. Incorrect password rejection
-3. Password hashing and salting
-4. Empty username validation
-5. Short password validation
-6. Duplicate username validation
-7. SQLite users table creation
-8. CSV data loading
+### Authentication Tests
+
+1. Empty username validation
+2. Correct password verification
+3. Password hashing with random salts
+4. Short password validation
+5. Duplicate username validation
+
+### Database Tests
+
+6. SQLite users table creation
+7. CSV data loading
+
+### CRUD Test
+
+8. Creating and retrieving an earthquake record
+
+### Testing Results
+
+All eight automated tests passed successfully.
+
+Result: Ran 8 tests - OK
+
+The database tests use temporary files or
+in-memory SQLite databases to avoid modifying
+the original earthquake dataset.
 
 ## Security
 
@@ -160,12 +233,20 @@ should be understood and verified by its author.
 
 ## Project Status
 
-The application currently supports data loading,
-authentication and a protected data dashboard.
+The application currently supports:
 
-Additional functionality and documentation may be
-developed as part of the coursework.
+- External earthquake data collection
+- CSV data storage
+- SQLite database integration
+- Secure user authentication
+- Protected Streamlit dashboard
+- Create, Read, Update and Delete operations
+- Earthquake magnitude distribution visualisation
+- Earthquake depth statistics
+- Eight passing automated tests
 
+The core application features have been
+implemented and tested.
 ## Author
 
 CST1510 Coursework 2
